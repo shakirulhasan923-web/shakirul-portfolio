@@ -5,3 +5,60 @@
     object-fit: cover;
     object-position: center;
 }
+
+.education-list {
+    display: grid;
+    gap: 16px;
+}
+
+.education-card {
+    transition: 0.3s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-3px);
+    border-color: #a3e635;
+}
+
+.contact-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.contact-details p {
+    background: #171717;
+    border: 1px solid #303030;
+    padding: 22px;
+    border-radius: 12px;
+    margin: 0;
+    transition: 0.3s ease;
+}
+
+.contact-details p:hover {
+    border-color: #a3e635;
+    transform: translateY(-3px);
+}
+
+.contact-details strong {
+    display: block;
+    margin-bottom: 10px;
+    color: #a3e635;
+}
+
+.contact-details a {
+    color: #ffffff;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-details a:hover {
+    color: #a3e635;
+}
+
+@media (max-width: 600px) {
+    .contact-details {
+        grid-template-columns: 1fr;
+    }
+}
