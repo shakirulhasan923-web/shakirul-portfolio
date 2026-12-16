@@ -62,3 +62,207 @@
         grid-template-columns: 1fr;
     }
 }
+/* Dark and Light Mode Toggle */
+.theme-toggle {
+    background: #171717;
+    border: 1px solid #303030;
+    color: #ffffff;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.theme-toggle:hover {
+    border-color: #a3e635;
+    transform: rotate(20deg);
+}
+/* Light Mode Theme */
+
+body.light-mode {
+    --bg: #f5f7fa;
+    --panel: #ffffff;
+    --panel2: #edf1f5;
+    --text: #171b24;
+    --muted: #596273;
+    --line: #dce1e8;
+}
+
+/* Navbar */
+body.light-mode .site-header {
+    background: rgba(245, 247, 250, 0.9);
+}
+
+body.light-mode .nav-links {
+    color: #596273;
+}
+
+body.light-mode .menu-toggle {
+    color: #171b24;
+}
+
+/* Sections */
+body.light-mode .section-alt {
+    border-color: #dce1e8;
+}
+
+body.light-mode .about-lead {
+    color: #252b36;
+}
+
+/* Cards */
+body.light-mode .education-card p {
+    color: #596273;
+}
+
+body.light-mode .project-top {
+    color: #596273;
+}
+
+body.light-mode .tag-list span {
+    color: #343b49;
+    border-color: #dce1e8;
+}
+
+/* Footer */
+body.light-mode .footer p {
+    color: #596273;
+}
+/* Fix remaining dark boxes in Light Mode */
+
+body.light-mode .contact-details p {
+    background: #ffffff;
+    border-color: #dce1e8;
+}
+
+body.light-mode .contact-details a {
+    color: #171b24;
+}
+
+body.light-mode .visual-frame {
+    background: linear-gradient(145deg, #ffffff, #edf1f5);
+    border-color: #dce1e8;
+}
+
+body.light-mode .avatar-placeholder {
+    background: #e5eaf0;
+    border-color: #dce1e8;
+}
+
+body.light-mode .nav-contact {
+    color: #171b24 !important;
+}
+
+body.light-mode .nav-links {
+    background: #f5f7fa;
+}
+/* Light Mode Project Logos */
+
+body.light-mode .art-one {
+    background: linear-gradient(135deg, #e0eeee, #f2f7f7);
+    color: #315b59;
+}
+
+body.light-mode .art-two {
+    background: linear-gradient(135deg, #f5edda, #fff9e9);
+    color: #80652b;
+}
+
+body.light-mode .art-three {
+    background: linear-gradient(135deg, #e7edda, #f5f9eb);
+    color: #55751c;
+}
+
+/* Scroll Reveal Animation */
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* Typing Animation */
+.typing-text {
+    color: var(--accent);
+}
+
+.typing-cursor {
+    color: var(--accent);
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+/* Profile Image Hover Animation */
+.avatar-placeholder img {
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.avatar-placeholder img:hover {
+    transform: scale(1.06);
+    filter: brightness(1.08);
+}
+/* Project Cards Hover Animation */
+.project-card {
+    transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent);
+    box-shadow: 0 12px 30px rgba(163, 230, 53, 0.12);
+}
+/* Navbar Hover Animation */
+.nav-links a {
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.nav-contact {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.nav-contact:hover {
+    transform: translateY(-2px);
+}
+
+/* Global Lift Hover Effect */
+
+.button,
+.text-link,
+.nav-links a,
+.theme-toggle,
+.footer-links a,
+.tag-list span {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.button:hover,
+.text-link:hover,
+.nav-links a:hover,
+.theme-toggle:hover,
+.footer-links a:hover,
+.tag-list span:hover {
+    transform: translateY(-3px);
+}
+/* Navbar Link Lift Effect */
+.nav-links a {
+    display: inline-block;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a:hover {
+    transform: translateY(-4px);
+    color: var(--accent);
+}
